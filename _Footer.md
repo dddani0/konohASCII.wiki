@@ -1,1 +1,1 @@
-f
+# More KONOHASCII and other updates, [here](https://linktr.ee/devley0)!
