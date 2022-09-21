@@ -15,7 +15,7 @@ As of the 20th, I committed three pushes to the main branch. You can access thes
 You can read more about the behavior, [here](https://github.com/marloss/konohASCII/issues/4)!
 
 The current task was to make a dynamic basic enemy, which will be flexible enough to react to anything. To make an enemy, so complex is a hard task, to say the least. My method is to look at most scenarios and generalize a solution, but give it a few breaks, so it can realign itself when in a pickle. 
-The basic enemy must have a pathfinding system suitable for the game environment. As I looked at my options I came to a conclusion, that either I'll have to use a framework, or design my own pathfinding. I'm still hesitating about the decision, but development can't halt completely, so I'll push it aside as of now. When I'll have more time. (more on that later.)
+The basic enemy must have a pathfinding system suitable for the game environment. As I looked at my options I concluded, that either I'll have to use a framework, or design my pathfinding. I'm still hesitating about the decision, but development can't halt completely, so I'll push it aside as of now. When I'll have more time. (more on that later.)
 
 # Rethinking the player agility
 You can read more about the currently implemented movement, [here](https://github.com/marloss/konohASCII/issues/6)!
@@ -25,7 +25,7 @@ As you may have experienced, Naruto has some useful abilities. They can walk, ju
 # Sprite work
 You can read more about the issue, [here](https://github.com/marloss/konohASCII/issues/20)!
 
-Sprites are the most unique aesthetic of KONOHASCII. The idea is built on top of it. It's a fine line, which segregates it from any other 2D action platformer. Producing the artwork for the game is the most exhausting. I mainly consider myself a Game designer and programmer at heart, my art is passable at best. It's a torture-producing art with this method. It's basically dragging and dropping layers on top of the art. The biggest con is the time consumption. A bigger sprite sheet might take 5 or 6 hours to make. However, it's the no-brainer part of the production, which can be assigned at the late scope. I realized to make the player stand out from the background, the background must be colored in. It's a revelation, I know! So this issue consists of making backgrounds for already existing sprites and making new sprite sheets.
+Sprites are the most unique aesthetic of KONOHASCII. The idea is built on top of it. It's a fine line, which segregates it from any other 2D action platformer. Producing the artwork for the game is the most exhausting. I mainly consider myself a Game designer and programmer at heart, my art is passable at best. It's a torture-producing art with this method. It's dragging and dropping layers on top of the art. The biggest con is the time consumption. A bigger sprite sheet might take 5 or 6 hours to make. However, it's the no-brainer part of the production, which can be assigned at the late scope. I realized to make the player stand out from the background, the background must be colored in. It's a revelation, I know! So this issue consists of making backgrounds for already existing sprites and making new sprite sheets.
 
 
 ![Névtelen-1](https://user-images.githubusercontent.com/49081673/191370609-d54f6faf-b373-4e76-9a17-0a3fa40cf708.png)
@@ -35,7 +35,7 @@ As we speak, you can check the issue and the project page to see the latest chan
 
 ![news](https://user-images.githubusercontent.com/49081673/191371083-b7ec8020-335d-4131-b699-c3259628fce7.png)
 
-In September I made an Instagram, where I addressed the news.
-As you may know, I'm studying at the University of Pécs Faculty of Sciences, which is a huge deal for me! It's like I'm smart or something haha. Because of this, I'll have less time to work on the game. I don't expect tears of sadness, because nobody really cares about the project (to my knowledge), which is okay. It's not the most creative project, but coming up with your own game idea is harder than anybody thinks. Executing a huge project as an indie developer is exhausting and tireless work. You have to do a 30+ man job as a solo developer. Looking further than the martyr competition, it's also one of the greatest forms of art expression, since almost every branch of humanity can merge into one entity. I know what I want, and what I'll do, so if you're following me, thank you so much, if you don't you're also cool! The project is going forward at a slow, but constant pace. I can say that you should expect updates about the project from me!
+In September I made an Instagram post, where I addressed the news.
+As you may know, I'm studying at the University of Pécs Faculty of Sciences, which is a huge deal for me! It's like I'm smart or something haha. Because of this, I'll have less time to work on the game. I don't expect tears of sadness, because nobody cares about the project (to my knowledge), which is okay! If you're following me, thank you so much, if you don't you're also cool! The project is going forward at a slow, but constant pace. I can say that you should expect updates about the project from me!
 
 You can catch me on social media, or reach out [here](https://linktr.ee/devley0)! Thanks for reading, stay tuned for more development updates!
