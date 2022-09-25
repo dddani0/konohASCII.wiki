@@ -14,7 +14,7 @@ As of the 20th, I committed three pushes to the main branch. You can access thes
 # Progress on the basic enemy
 You can read more about the behavior, [here](https://github.com/marloss/konohASCII/issues/4)!
 
-The current task was to make a dynamic basic enemy, which will be flexible enough to react to anything. To make an enemy, so complex is a hard task, to say the least. My method is to look at most scenarios and generalize a solution, but give it a few breaks, so it can realign itself when in a pickle. 
+The current task was to make a dynamic basic enemy, which will be flexible enough to react to anything. To make an enemy, so complex is a hard task. My method is to look at most scenarios and generalize a solution, but give it a few breaks, so it can realign itself when in a pickle. 
 The basic enemy must have a pathfinding system suitable for the game environment. As I looked at my options I concluded, that either I'll have to use a framework, or design my pathfinding. I'm still hesitating about the decision, but development can't halt completely, so I'll push it aside as of now. When I'll have more time. (more on that later.)
 
 # Rethinking the player agility
@@ -25,7 +25,12 @@ As you may have experienced, Naruto has some useful abilities. They can walk, ju
 # Sprite work
 You can read more about the issue, [here](https://github.com/marloss/konohASCII/issues/20)!
 
-Sprites are the most unique aesthetic of KONOHASCII. The idea is built on top of it. It's a fine line, which segregates it from any other 2D action platformer. Producing the artwork for the game is the most exhausting. I mainly consider myself a Game designer and programmer at heart, my art is passable at best. It's a torture-producing art with this method. It's dragging and dropping layers on top of the art. The biggest con is the time consumption. A bigger sprite sheet might take 5 or 6 hours to make. However, it's the no-brainer part of the production, which can be assigned at the late scope. I realized to make the player stand out from the background, the background must be colored in. It's a revelation, I know! So this issue consists of making backgrounds for already existing sprites and making new sprite sheets.
+Sprites are the most unique aesthetic of KONOHASCII. The idea is built on top of it. It's a fine line, which segregates it from any other 2D action platformer. Producing the artwork for the game is the most exhausting. I mainly consider myself a Game designer and programmer at heart, my art is passable at best. It's a torture-producing art with this method. It's dragging and dropping layers on top of the art. The biggest con is the time consumption. A bigger sprite sheet might take 5 or 6 hours to make. However, the no-brainer part of the production can be assigned at the late scope. I realized to make the player stand out from the background, the background must be colored in. It's a revelation, I know! So this issue consists of making backgrounds for already existing sprites and making new sprite sheets.
+
+# Spawn animation
+You can read more about the issue, [here](https://github.com/marloss/konohASCII/issues/22)
+
+Spawn animation is a great way to introduce a playable character's personality, play style, etc. Kind of Mortal Kombat, where we see every character's introduction. It would also look very cool, with minimum implementation.
 
 
 ![Névtelen-1](https://user-images.githubusercontent.com/49081673/191370609-d54f6faf-b373-4e76-9a17-0a3fa40cf708.png)
