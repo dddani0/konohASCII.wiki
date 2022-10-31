@@ -44,3 +44,5 @@ In September I made an Instagram post, where I addressed the news.
 As you may know, I'm studying at the University of Pécs Faculty of Sciences, which is a huge deal for me! It's like I'm smart or something haha. Because of this, I'll have less time to work on the game. I don't expect tears of sadness, because nobody cares about the project (to my knowledge), which is okay! If you're following me, thank you so much, if you don't you're also cool! The project is going forward at a slow, but constant pace. I can say that you should expect updates about the project from me!
 
 You can catch me on social media, or reach out [here](https://linktr.ee/devley0)! Thanks for reading, stay tuned for more development updates!
+
+# _**You can read [More Monthly updates here!](https://github.com/marloss/konohASCII/wiki/Monthly-Updates)**_
