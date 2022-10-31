@@ -27,3 +27,5 @@ I have some unfortunate news. The sprite sheets, that are used in-game, are most
 - Others associated with the "Naruto Ninja Council 2 rips"
 
 You can catch me on social media, or reach out [here](https://linktr.ee/devley0)! Thanks for reading, stay tuned for more development updates!
+
+# _**You can read [More Monthly updates here!](https://github.com/marloss/konohASCII/wiki/Monthly-Updates)**_
