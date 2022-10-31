@@ -1,4 +1,4 @@
-![vip](https://user-images.githubusercontent.com/49081673/199070047-7e13d7e9-7d11-4908-81a4-659aeeaf1340.png)
+![vip](https://user-images.githubusercontent.com/49081673/199072134-0dcdcc40-c918-4dc3-bb28-b458c0fa0b3e.png)
 
 You can see the monthly updates listed here!
 - [September update](https://github.com/marloss/konohASCII/wiki/September-Update)
