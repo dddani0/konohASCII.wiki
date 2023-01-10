@@ -27,5 +27,5 @@ After installing the editor and opening the hub, click "Open", and search for th
 After opening the project, just select the right editor version, and you can use the project.
 
 # How can I keep up?
-You can see all the documented monthly updates sorted neatly, on the [monthly updates page](https://github.com/marloss/konohASCII/wiki/Monthly-Updates).
+You can see all the documented monthly updates sorted neatly, on the [monthly updates page](https://github.com/marloss/konohASCII/wiki/Monthly-Updates-(disambiguation)).
 You can also watch my social media, or just leave me a message!
