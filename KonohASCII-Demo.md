@@ -1,6 +1,9 @@
-![lofaszaa](https://user-images.githubusercontent.com/49081673/187069095-ec4813ce-7c53-4a18-9f85-48768d6a7150.png)
+![Névtelen-2](https://user-images.githubusercontent.com/49081673/214177345-fff733b3-3e3c-4c63-a8cc-e380755ff0e9.png)
 
+The end goal of the project is to finish the demo version, which aims to showcase what was visioned in the game jam by me. The game is aimed to release by the end of 2023.
 
-The first greater milestone is to complete the demo version of the game. However, since I'm developing the game alone, it takes time. The demo will be available in 2023. Until then, you should follow my [social media](https://linktr.ee/devley0) for updates and devlogs! 
+***
 
-The progress is also tracked [here](https://github.com/marloss/konohASCII/milestone/1)! I'll do my best to work on the game, as much as possible.
+![Névtelen-2](https://user-images.githubusercontent.com/49081673/214177476-c1793d0b-541d-469a-bf95-30fd6f4b610d.png)
+
+The progress is recorded, [here](https://github.com/marloss/konohASCII/milestone/1)!
