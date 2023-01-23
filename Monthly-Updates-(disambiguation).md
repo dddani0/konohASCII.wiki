@@ -11,7 +11,9 @@ You can see the monthly updates listed here!
 - 2023 April update
 - 2023 May update
 - 2023 June update
-- 2023 June update
-- 2023 June update
-- 2023 June update
-- 2023 June update
+- 2023 July update
+- 2023 August update
+- 2023 September update
+- 2023 October update
+- 2023 November update
+- 2023 December update
