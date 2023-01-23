@@ -18,11 +18,11 @@ You can easily download the project files on the Github repository, by clicking 
 The project uses an older editor. The version is 2020.1.3, which you can download [here](https://unity3d.com/unity/whats-new/2020.1.3). It might take a while to download
 
 ## 3. Opening the project
-![image](https://user-images.githubusercontent.com/49081673/187034949-4196e9db-d012-438f-beb6-2f13fd9773da.png)
+![image](https://user-images.githubusercontent.com/49081673/214178984-facbe128-722b-453a-800d-5b1aafb6ef98.png)
 
 After installing the editor and opening the hub, click "Open", and search for the "_KONOHASCII" folder, which contains the latest changes and all the files from the project.
 
-![image](https://user-images.githubusercontent.com/49081673/187035076-d7f5e70a-f66b-4627-b7ef-27c148ba3392.png)
+![image](https://user-images.githubusercontent.com/49081673/214178409-873a1554-d620-4d07-a43c-75680e94b551.png)
 
 After opening the project, just select the right editor version, and you can use the project.
 
