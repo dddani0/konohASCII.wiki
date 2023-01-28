@@ -1,8 +1,8 @@
 ![image](https://user-images.githubusercontent.com/49081673/187068648-caec60ca-0db4-44c4-ac5e-0d0799b0bd90.png)
 # What is KonohASCII?
-**KonohASCII** is a free-to-play 2D action Sidescroller Naruto fan game developed and designed by Mikus Dániel. The idea was first envisioned in a [game jam](https://itch.io/jam/text-rpg-jam), in late 2019. The premise is instead of pixels, you have letters, numbers, and other UTF-8 characters representing the graphics. After a thousand hours, and a few tries, this is will be the final version of the project.
+**KonohASCII** is an unofficial Naruto Fan game, solely developed by Mikus Dániel. The premise is simple: combine 2D action scroller with the Hollywood idea of CMD. The idea was initially envisioned in a [game jam](https://itch.io/jam/text-rpg-jam), in late 2019.
 
-As a shinobi, you have to jump, punch, climb and fight yourself over your opponents. You can play as remarkable ninjas, such as Naruto, the nine-tail jinchuriki, or Sasuke, the last Uchiha, who seeks revenge, and others! You can complete the story mode of KonohASCII, where you have to free your friends and prove your strength! You can also practice and clear dungeons. _**This is a battle of wits and ASCII codes...?**_
+As a shinobi, you have to jump, punch, climb and fight yourself over your opponents. You can play as remarkable ninjas, such as Naruto, the nine-tail jinchuriki, or Sasuke, the last Uchiha, who seeks revenge!
 
 You can Fork, Download and access the project files on the public GitHub repository of the project. Read more at [the repository](https://github.com/marloss/konohASCII!)!
 
