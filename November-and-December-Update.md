@@ -74,4 +74,4 @@ You would input a linear image, with outlines, and It would fill it with sprites
 
 You can catch me on social media, or reach out [here](https://linktr.ee/devley0)! Thanks for reading, stay tuned for more development updates!
 
-# _**You can read [More Monthly updates here!](https://github.com/marloss/konohASCII/wiki/Monthly-Updates)**_
+# _**You can read [More Monthly updates here!](https://github.com/marloss/konohASCII/wiki/Monthly-Updates-(disambiguation))**_
