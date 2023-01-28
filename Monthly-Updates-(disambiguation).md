@@ -5,7 +5,7 @@ You can see the monthly updates listed here! You can also follow me [on my socia
 - [2022 October update](https://github.com/marloss/konohASCII/wiki/October-Update)
 - [2022 November update](https://github.com/marloss/konohASCII/wiki/November-and-December-Update)
 - [2022 December update](https://github.com/marloss/konohASCII/wiki/November-and-December-Update)
-- 2023 January update
+- [2023 January update](https://github.com/marloss/konohASCII/wiki/January-Update)
 - 2023 February update
 - 2023 March update
 - 2023 April update
