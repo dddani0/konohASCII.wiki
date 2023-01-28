@@ -39,6 +39,29 @@ You can read more about the Secondary Weapon, [here](https://github.com/marloss/
 
 I fleshed out the throwable weapons, so it serves their purpose. I wanted to design a handful of weapons, each with its pros and cons. For the near future, I plan to make it so you can apply effects, such as an explosion on impact, bleeding damage, and poison damage. I also want to have a rigged shuriken. Once the player activates it, the weapon homes to the nearest target.
 
+***
+
+![whatsnext](https://user-images.githubusercontent.com/49081673/215284986-19d67277-545c-4d2f-a6dd-9625e57298dc.png)
+
+When you develop something, you should strive to maintain it. The current codebase is very fragile. I always planned on eventually rewriting, but before it becomes a daunting task, I'll take it upon myself to do it now!
+
+I've recently learned about delegates, events, and unity events which is mindblowing, considering that I've been using unity for half a decade! I also want to reduce dependency.
+
+The current model - if I graph it - looks like this:
+
+![image](https://user-images.githubusercontent.com/49081673/215285905-d977a4db-ec25-4c78-89c7-f04c48846f28.png)
+
+It should be like this:
+
+![image](https://user-images.githubusercontent.com/49081673/215285976-9749478e-e66a-4319-b00c-9b7138d1a080.png)
+
+That's a bit simplified, but to take away, dependency is unavoidable but could be reduced, with the proper use of tools, which C# operates with! 
+So in the following weeks, I'll rework the scripts!
+
+I also wish to precisely set the scope, to be able to finish the game. To motivate myself, I'll try to post more frequently.
+
+***
+
 You can catch me on social media, or reach out [here](https://linktr.ee/devley0)! Thanks for reading, stay tuned for more development updates!
 
 # _**You can read [More Monthly updates here!](https://github.com/marloss/konohASCII/wiki/Monthly-Updates)**_
