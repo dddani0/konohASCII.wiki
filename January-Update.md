@@ -62,6 +62,12 @@ I also wish to precisely set the scope, to be able to finish the game. To motiva
 
 ***
 
+![DEL](https://user-images.githubusercontent.com/49081673/215286561-2d1f2966-0552-4e28-b001-953ec29a13a8.png)
+
+
+
+***
+
 You can catch me on social media, or reach out [here](https://linktr.ee/devley0)! Thanks for reading, stay tuned for more development updates!
 
 # _**You can read [More Monthly updates here!](https://github.com/marloss/konohASCII/wiki/Monthly-Updates)**_
