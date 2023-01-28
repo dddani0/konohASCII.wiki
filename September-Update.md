@@ -17,7 +17,7 @@ You can read more about the behavior, [here](https://github.com/marloss/konohASC
 The current task was to make a dynamic basic enemy, which will be flexible enough to react to anything. To make an enemy, so complex is a hard task. My method is to look at most scenarios and generalize a solution, but give it a few breaks, so it can realign itself when in a pickle. 
 The basic enemy must have a pathfinding system suitable for the game environment. As I looked at my options I concluded, that either I'll have to use a framework, or design my pathfinding. I'm still hesitating about the decision, but development can't halt completely, so I'll push it aside as of now. When I'll have more time. (more on that later.)
 
-# Rethinking the player agility
+# Rethinking the player's agility
 You can read more about the currently implemented movement, [here](https://github.com/marloss/konohASCII/issues/6)!
 
 As you may have experienced, Naruto has some useful abilities. They can walk, jump, grapple the wall, and jump from the wall. Seems vague for a 2D action platformer, and you're right! I came to the realization when participating in a [local game jam](https://www.facebook.com/events/336379091958149/?acontext=%7B%22event_action_history%22%3A[%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22left_rail%22%2C%22surface%22%3A%22bookmark%22%7D%2C%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22left_rail%22%2C%22surface%22%3A%22bookmark%22%7D%2C%7B%22extra_data%22%3A%22%22%2C%22mechanism%22%3A%22calendar_past_events_unit%22%2C%22surface%22%3A%22bookmark_calendar%22%7D]%2C%22ref_notif_type%22%3Anull%7D). We designed a fluid-movement system based on the [GMTK](https://gmtk.itch.io/platformer-toolkit) guide. Compared to theirs, mine feels like a robotic mess. Works, but it's not good. So I decided to rework the movement, and expand it with new elements. Such as wall-running at 90, 180, and 270 degrees, pushing against the wall, walk animation, and stop-sliding. The priorities have shifted, as the movement system is more-easily to implement. A lot depends on the movement, if it's great, the game feels amazing!
@@ -35,7 +35,7 @@ Spawn animation is a great way to introduce a playable character's personality, 
 
 ![Névtelen-1](https://user-images.githubusercontent.com/49081673/191370609-d54f6faf-b373-4e76-9a17-0a3fa40cf708.png)
 
-As we speak, you can check the issue and the project page to see the latest changes in the scope. We're still in early development, and the scope is roughly calculated. However, I make mistakes during productions. I'm not a professional, and it's unfortunately still a hobby. I'm still learning even after 5 years of studying, and I hope I'll be in the long run. You can always just ask me about the project or reach me basically on any social media. Feel free to do so!
+As we speak, you can check the issue and the project page to see the latest changes in the scope. We're still in early development, and the scope is roughly calculated. However, I make mistakes during production. I'm not a professional, and it's unfortunately still a hobby. I'm still learning even after 5 years of studying, and I hope I'll be in the long run. You can always just ask me about the project or reach me basically on any social media. Feel free to do so!
 
 
 ![news](https://user-images.githubusercontent.com/49081673/191371083-b7ec8020-335d-4131-b699-c3259628fce7.png)
@@ -45,4 +45,4 @@ As you may know, I'm studying at the University of Pécs Faculty of Sciences, wh
 
 You can catch me on social media, or reach out [here](https://linktr.ee/devley0)! Thanks for reading, stay tuned for more development updates!
 
-# _**You can read [More Monthly updates here!](https://github.com/marloss/konohASCII/wiki/Monthly-Updates)**_
+# _**You can read [More Monthly updates here!](https://github.com/marloss/konohASCII/wiki/Monthly-Updates-(disambiguation))**_
