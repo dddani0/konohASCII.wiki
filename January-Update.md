@@ -64,7 +64,7 @@ I also wish to precisely set the scope, to be able to finish the game. To motiva
 
 ![DEL](https://user-images.githubusercontent.com/49081673/215286561-2d1f2966-0552-4e28-b001-953ec29a13a8.png)
 
-
+I do have not much to share, but I'll wish to participate in the [upcoming, local game jam, on February 6th](https://globalgamejam.org/2023/jam-sites/nemesys-games-budapest-jam-site-2023). I had the chance to work with other talented individuals [back in September](https://hungame.blog/2022/08/22/gamejam-hunjam-2022-szept-16-18/). I'm looking forward to this one!
 
 ***
 
